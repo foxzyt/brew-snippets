@@ -1,0 +1,1 @@
+![Build Status](https://img.shields.io/github/actions/workflow/status/foxzyt/brew/ci.yml)

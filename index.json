@@ -1,0 +1,37 @@
+{
+  "cpp-main": {
+    "path": "cpp/main.cpp",
+    "description": "Standard C++ main template",
+    "language": "cpp"
+  },
+  "python-req": {
+    "path": "python/requests_get.py",
+    "description": "Simple HTTP GET using requests",
+    "language": "python"
+  },
+  "html-boiler": {
+    "path": "html/index.html",
+    "description": "HTML5 Boilerplate",
+    "language": "html"
+  },
+  "js-debounce": { "path": "javascript/debounce.js", "description": "Debounce function to limit rate of execution", "language": "javascript" },
+  "py-walk": { "path": "python/os_walk.py", "description": "Recursively list all files in directory", "language": "python" },
+  "java-http": { "path": "java/http_client.java", "description": "Async HTTP client request (Java 11+)", "language": "java" },
+  "ts-api": { "path": "typescript/generic_api.ts", "description": "Generic fetch wrapper for typed APIs", "language": "typescript" },
+  "cpp-binary": { "path": "cpp/binary_search.cpp", "description": "Binary search algorithm implementation", "language": "cpp" },
+  "cs-linq": { "path": "csharp/linq_query.cs", "description": "LINQ query for filtering and sorting", "language": "csharp" },
+  "php-route": { "path": "php/laravel_route.php", "description": "Laravel route with controller and middleware", "language": "php" },
+  "go-chan": { "path": "go/goroutine_channel.go", "description": "Basic goroutine and channel communication", "language": "go" },
+  "rs-error": { "path": "rust/error_handling.rs", "description": "Result-based error handling pattern", "language": "rust" },
+  "sql-join": { "path": "sql/join_aggregate.sql", "description": "Aggregate query with LEFT JOIN and HAVING", "language": "sql" },
+  "rb-mig": { "path": "ruby/rails_migration.rb", "description": "Rails database migration template", "language": "ruby" },
+  "swift-pub": { "path": "swift/combine_publisher.swift", "description": "Combine framework publisher example", "language": "swift" },
+  "kt-launch": { "path": "kotlin/coroutine_scope.kt", "description": "Kotlin coroutine launch in ViewModel", "language": "kotlin" },
+  "dart-widget": { "path": "dart/flutter_stateless.dart", "description": "Simple Flutter stateless widget", "language": "dart" },
+  "sh-backup": { "path": "shell/backup_script.sh", "description": "Bash script for timestamped backups", "language": "bash" },
+  "css-grid": { "path": "css/grid_layout.css", "description": "Responsive grid layout template", "language": "css" },
+  "html-pwa": { "path": "html/pwa_manifest.html", "description": "PWA manifest and theme meta tags", "language": "html" },
+  "docker-compose": { "path": "docker/docker_compose.yml", "description": "PostgreSQL service for docker-compose", "language": "yaml" },
+  "md-badge": { "path": "markdown/github_badge.md", "description": "GitHub Actions status badge template", "language": "markdown" },
+  "lua-nvim": { "path": "lua/neovim_config.lua", "description": "Neovim keymap configuration", "language": "lua" }
+}

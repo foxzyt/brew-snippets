@@ -1,0 +1,1 @@
+Route::get('/user/{id}', [UserController::class, 'show'])->middleware('auth');
