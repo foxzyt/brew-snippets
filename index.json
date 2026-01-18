@@ -14,7 +14,7 @@
     "description": "HTML5 Boilerplate",
     "language": "html"
   },
-  "js-debounce": { "path": "javascript/debounce.js", "description": "Debounce function to limit rate of execution", "language": "javascript" },
+  "js-debounce": { "path": "javascript/debounce.md", "description": "Debounce function to limit rate of execution", "language": "javascript" },
   "py-walk": { "path": "python/os_walk.py", "description": "Recursively list all files in directory", "language": "python" },
   "java-http": { "path": "java/http_client.java", "description": "Async HTTP client request (Java 11+)", "language": "java" },
   "ts-api": { "path": "typescript/generic_api.ts", "description": "Generic fetch wrapper for typed APIs", "language": "typescript" },
